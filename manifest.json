@@ -1,0 +1,16 @@
+{
+  "name": "Unicorn Math Kingdom",
+  "short_name": "Unicorn Math",
+  "description": "A magical math adventure — free the five Color Crystals and bring back the Rainbow!",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffd9ec",
+  "theme_color": "#ff5fa8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

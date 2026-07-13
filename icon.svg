@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8ec2"/>
+      <stop offset=".55" stop-color="#ff5fa8"/>
+      <stop offset="1" stop-color="#b05ce8"/>
+    </linearGradient>
+    <linearGradient id="horn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset="1" stop-color="#f0a92e"/>
+    </linearGradient>
+    <linearGradient id="mane" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5fa8"/>
+      <stop offset=".3" stop-color="#ffc94d"/>
+      <stop offset=".55" stop-color="#5fd8a5"/>
+      <stop offset=".78" stop-color="#7cc4ff"/>
+      <stop offset="1" stop-color="#b78aff"/>
+    </linearGradient>
+  </defs>
+  <!-- background -->
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <!-- soft sparkles -->
+  <circle cx="92" cy="108" r="10" fill="#fff" opacity=".55"/>
+  <circle cx="430" cy="90" r="7" fill="#fff" opacity=".5"/>
+  <circle cx="448" cy="330" r="9" fill="#fff" opacity=".45"/>
+  <circle cx="70" cy="300" r="6" fill="#fff" opacity=".45"/>
+  <path d="M418 158 l7 18 18 7 -18 7 -7 18 -7 -18 -18 -7 18 -7 Z" fill="#fff" opacity=".85"/>
+  <path d="M96 402 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6 Z" fill="#fff" opacity=".7"/>
+  <!-- rainbow mane behind head -->
+  <circle cx="196" cy="150" r="52" fill="url(#mane)"/>
+  <circle cx="162" cy="216" r="56" fill="url(#mane)"/>
+  <circle cx="148" cy="292" r="52" fill="url(#mane)"/>
+  <circle cx="158" cy="362" r="44" fill="url(#mane)"/>
+  <circle cx="184" cy="140" r="20" fill="#fff" opacity=".28"/>
+  <circle cx="150" cy="206" r="22" fill="#fff" opacity=".28"/>
+  <circle cx="138" cy="284" r="20" fill="#fff" opacity=".28"/>
+  <!-- ear -->
+  <polygon points="238,118 268,44 300,124" fill="#fff"/>
+  <polygon points="250,114 268,66 282,116" fill="#ffd3e8"/>
+  <!-- horn -->
+  <polygon points="300,110 342,22 360,116" fill="url(#horn)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <line x1="313" y1="86" x2="352" y2="94" stroke="#fff" stroke-width="7" opacity=".7" stroke-linecap="round"/>
+  <line x1="322" y1="58" x2="350" y2="65" stroke="#fff" stroke-width="6" opacity=".7" stroke-linecap="round"/>
+  <!-- head -->
+  <circle cx="290" cy="240" r="118" fill="#fff"/>
+  <!-- snout -->
+  <ellipse cx="360" cy="286" rx="52" ry="40" fill="#ffe4f1"/>
+  <circle cx="376" cy="278" r="6.5" fill="#d78ab2"/>
+  <circle cx="356" cy="298" r="6.5" fill="#d78ab2"/>
+  <!-- eye -->
+  <circle cx="272" cy="234" r="19" fill="#47285a"/>
+  <circle cx="279" cy="226" r="7" fill="#fff"/>
+  <path d="M244 208 q-14 -10 -28 -7" stroke="#47285a" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- blush -->
+  <ellipse cx="318" cy="300" rx="22" ry="13" fill="#ff9ec7" opacity=".65"/>
+  <!-- smile -->
+  <path d="M330 316 q14 12 30 4" stroke="#c76da0" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- forelock over forehead -->
+  <circle cx="232" cy="140" r="34" fill="url(#mane)"/>
+  <circle cx="224" cy="132" r="13" fill="#fff" opacity=".3"/>
+  <!-- +  x  math sparkle bottom right -->
+  <g transform="translate(398,404)" opacity=".95">
+    <rect x="-40" y="-9" width="80" height="18" rx="9" fill="#fff"/>
+    <rect x="-9" y="-40" width="18" height="80" rx="9" fill="#fff"/>
+  </g>
+</svg>
