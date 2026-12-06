@@ -1,5 +1,5 @@
 /* Unicorn Math Kingdom — service worker (offline app shell) */
-const CACHE = 'umk-v1';
+const CACHE = 'umk-v2';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
